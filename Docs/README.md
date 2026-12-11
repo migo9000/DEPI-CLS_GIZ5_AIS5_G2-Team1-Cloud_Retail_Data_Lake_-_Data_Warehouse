@@ -342,7 +342,7 @@ gantt
 | 5 | Data-quality gates (`03`) & automated defect-coverage tests (`tests/test_problem_coverage.py`) | Esraa | MS4 | 🟩 |
 | 6 | Prefect/Papermill orchestration & Docker setup (`pipeline.py`, `docker-compose.yml`) | Asmaa | MS4 | 🟩 |
 | 7 | Warehouse DDL/load (`06`), G3 check, and HTML insights/ERD (`07`) | Alaa / Esraa | MS5 | 🟩 |
-| 8 | Pipeline execution logs, `runs/` outputs & screenshots | Maged | MS6 | 🟨 Pending|
+| 8 | Pipeline execution logs, `runs/` outputs & screenshots | Maged | MS6 | 🟩 |
 | 9 | Technical README & documentation | Maged | MS6 | 🟩 |
 
 Status key: ⬜ not started · 🟨 in progress / written pending target verification · 🟩 done
@@ -485,7 +485,7 @@ GitHub (PR reviews, Issues) · Jupyter / Papermill · Prefect · PySpark · PyAr
 | T17 | `06_warehouse_ddl_and_load.ipynb`: schema-driven T-SQL DDL, `COPY INTO`, stats, audit | Alaa | Asmaa | 16 | T13, T14 | 🟩 |
 | T18 | `07_business_insights_and_erd.ipynb`: 18 T-SQL queries, `report.html`, `warehouse_erd.html`, pool pause | Esraa | Alaa | 14 | T17 | 🟩 |
 | T19 | End-to-end Azure Synapse run (`adls` mode: `00` → `07` + G3) | Asmaa | Alaa, Esraa | 8 | T04, T17, T18 | 🟩 |
-| T20 | Technical README, fresh-clone test, `runs/` screenshots & demo rehearsal | Maged | All | 12 | T16, T19 | 🟨 Pending |
+| T20 | Technical README, fresh-clone test, `runs/` screenshots & demo rehearsal | Maged | All | 12 | T16, T19 | 🟩 |
 
 **Total planned effort:** ~228 h.
 
