@@ -16,3 +16,4 @@ requests>=2.32
 pyodbc>=5.1
 tzdata
 pytest>=8
+streamlit==1.68.0
