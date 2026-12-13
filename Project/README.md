@@ -22,3 +22,6 @@ Normalized ERP tables (customers, customer_addresses, product_categories, produc
 
 ## Tests
 `python -m pytest tests -s` proves that every injectable defect is caught by the profile, that runs differ, and that a clean extract has no false alarms.
+
+## Streamlit dashboard
+`streamlit run dashboard/app.py` starts the server for the dashboard app displaying all reports produced by the pipeline.
